@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+.highlight {
+    background-color:#ff0000;
+    font-family:Verdana, "DejaVu Sans", sans-serif;
+}
+#heading {
+    color:#0000ff;
+    font-size:36px;
+}
+.large {
+    font-size:24px;
+}
+#notice {
+    background-color:#19fa19;
+    font-size:24px;
+    font-weight:bold;
+}
